@@ -6,4 +6,4 @@ Coal Block → Diamond:<br/>
 <img src=https://i.imgur.com/hc1ZPL4.png alt="Coal Block to Diamond (Recipe)"></img>
 <br/>
 Carbon Atom → Diamond Part:<br/>
-<img src=https://i.imgur.com/DYVOgin.png alt="Carbon to Diamond Part (Recipe)"></img>
+<img src=http://i.imgur.com/DYVOgin.png alt="Carbon to Diamond Part (Recipe)"></img>
