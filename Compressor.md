@@ -2,7 +2,8 @@ The compressor is a machine that requires fuel.<br/>
 It takes an item and adds a lot of pressure until it becomes something else.<br/>
 Here are some recipes:<br/><br/>
 
-Coal Block &larrow; Diamond:<br/>
-
+Coal Block → Diamond:<br/>
+<img src=https://i.imgur.com/hc1ZPL4.png></img>
 <br/>
-Carbon Atom &larrow; Diamond Part:<br/>
+Carbon Atom → Diamond Part:<br/>
+<img src=https://i.imgur.com/DYVOgin.png></img>
